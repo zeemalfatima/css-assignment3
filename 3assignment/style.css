@@ -1,0 +1,61 @@
+
+table {
+  border-collapse: separate; 
+  border-spacing: 0px;      
+}
+
+
+td, th {
+  padding: 60px;
+  border: 2px solid #ffffff; 
+  height: 50px;
+  width: 120px;
+}
+
+.header1 {
+  background-color:#fe6e61; 
+}
+
+.header2 {
+  background-color: rgb(106, 91, 148); 
+}
+
+.header3 {
+  background-color: hsl(84, 39%, 49%); 
+}
+
+.header4 {
+  background-color: #f6cac9; 
+}
+
+.cell1 {
+  background-color: rgb(145,168,209); 
+}
+
+.cell2 {
+  background-color: hsl(1, 30%, 45%); 
+}
+
+.cell3 {
+  background-color: #b564a7; 
+}
+
+.cell4 {
+  background-color: rgb(0, 154, 118); 
+}
+
+.cell5 {
+  background-color: hsl(10, 73%, 50%); 
+}
+
+.cell6 {
+  background-color: #44b8ad; 
+}
+
+.cell7 {
+  background-color: rgb(239, 191, 80); 
+}
+
+.cell8 {
+  background-color:hsl(238, 29%, 50%); 
+}
